@@ -30,7 +30,7 @@
   },
   "bb": {
     "name": "Honcho",
-    "description": "Persistent cross-session AI memory for every bb agent, powered by Honcho v3.",
+    "description": "Persistent cross-session AI memory with Honcho AI.",
     "branding": {
       "icon": "./assets/icon.svg"
     },
